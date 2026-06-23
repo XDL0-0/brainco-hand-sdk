@@ -218,6 +218,9 @@ celerybeat-schedule
 # Environments
 .env
 .venv
+
+# Editor settings
+.vscode/
 env/
 venv/
 ENV/
